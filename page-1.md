@@ -1,0 +1,1 @@
+just understanding the underlaying structures
